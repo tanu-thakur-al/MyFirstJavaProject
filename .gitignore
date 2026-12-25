@@ -30,4 +30,7 @@ bin/
 .DS_Store
 
 target/
+.idea/*.class
+
+*.class
 .idea/
